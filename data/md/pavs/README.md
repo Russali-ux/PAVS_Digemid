@@ -1,12 +1,12 @@
 # Alertas PAVS (FT-95) en Markdown
 
-- **Total de alertas:** 4393
+- **Total de alertas:** 4402
 - **Alerta más reciente:** 2026-12-28
 - **Origen:** Supabase `public.pavs_alertas`
 
 | Mes | Alertas |
 |---|---|
-| [2026-12](2026-12.md) | 319 |
+| [2026-12](2026-12.md) | 328 |
 | [2026-11](2026-11.md) | 452 |
 | [2026-10](2026-10.md) | 494 |
 | [2026-09](2026-09.md) | 367 |
